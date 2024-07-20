@@ -4,6 +4,9 @@
   ```zsh
   git clone git@github.com:lmllrjr/backbone-zsh-prompt.git ~/.zsh/backbone-zsh-prompt
   ```
+
+or
+
 * Clone into `~/.config/zsh`
   ```zsh
   git clone git@github.com:lmllrjr/backbone-zsh-prompt.git ~/.config/zsh/backbone-zsh-prompt
@@ -15,11 +18,17 @@
   curl -fLo ~/.zsh/backbone-zsh-prompt/bb.zsh --create-dirs \
   https://raw.githubusercontent.com/lmllrjr/backbone-zsh-prompt/main/bb.zsh
   ```
+
+or
+
 * Download to `~/.config/zsh`:
   ```zsh
   curl --create-dirs -o ~/.config/zsh/backbone-zsh-prompt/bb.zsh \
   https://raw.githubusercontent.com/lmllrjr/backbone-zsh-prompt/main/bb.zsh
   ```
+
+or
+
 * Simply just download the file without creating any directories:
   ```zsh
   curl -O https://raw.githubusercontent.com/lmllrjr/backbone-zsh-prompt/main/bb.zsh
@@ -32,6 +41,9 @@
   [ -f $HOME/.zsh/backbone-zsh-prompt/bb.zsh ] && \
   source $HOME/.zsh/backbone-zsh-prompt/bb.zsh
   ```
+
+or
+
 * Load from `~/.config/zsh`:
   ```zsh
   # only load prompt if the `bb.zsh` file exists

@@ -1,4 +1,3 @@
-# Install
 ## 1. Download
 ### Clone the repository:
 * Clone into `~/.zsh`
